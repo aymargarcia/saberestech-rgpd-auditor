@@ -2,7 +2,7 @@
 
 Solución de auditoría, detección inteligente de datos personales (PII) y seudonimización en el borde (*Edge / 5G MEC*) diseñada para garantizar el **cumplimiento del RGPD desde el diseño** antes de ingestar datos en plataformas analíticas como **Power BI** o **Microsoft Fabric**.
 
-![Panel Auditor RGPD Pre-NEXO](dashboard_rgpd.png)
+![Panel Auditor RGPD Pre-NEXO](./img/dashboard_rgpd.png)
 ---
 
 ## 🏗️ Arquitectura del Pipeline
