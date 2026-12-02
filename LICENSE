@@ -1,0 +1,20 @@
+LICENCIA PROPIETARIA DE SOFTWARE — TODOS LOS DERECHOS RESERVADOS
+Copyright (c) 2026 Aymar García — SABERES·TECH. Todos los derechos reservados.
+
+1. TITULARIDAD Y PROPIEDAD INTELECTUAL
+El software, código fuente (incluyendo scripts en R/Shiny), transformaciones ETL (Pentaho Data Integration .ktr), arquitectura, diseño visual y documentación contenidos en este repositorio ("Auditor & Sanitizador RGPD Pre-NEXO") son propiedad exclusiva de Aymar García (SABERES·TECH) y están protegidos por el Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual en España, así como por los tratados internacionales aplicables.
+
+2. USOS PERMITIDOS (EVALUACIÓN Y PORTAFOLIO)
+Se concede permiso únicamente para visualizar el código y ejecutarlo en entornos locales con fines de evaluación técnica, revisión de portafolio o demostración educativa utilizando exclusivamente los conjuntos de datos sintéticos incluidos en el repositorio.
+
+3. USOS PROHIBIDOS
+Queda estrictamente prohibida, sin autorización previa y expresa por escrito de la titular:
+a) La reproducción, copia, distribución, sublicencia o puesta a disposición de terceros de todo o parte del software.
+b) La modificación, adaptación o creación de obras derivadas con fines comerciales o de consultoría.
+c) El uso del software en entornos de producción o sobre datos reales de terceros fuera de los servicios contratados directamente con SABERES·TECH.
+
+4. EXENCIÓN DE GARANTÍAS
+Este software de demostración se proporciona "tal cual", sin garantías de ningún tipo. En ningún caso la titular será responsable de daños directos o indirectos derivados del uso indebido o no autorizado de este código.
+
+Contacto para licenciamiento y servicios profesionales:
+Aymar García — SABERES·TECH | https://saberes.tech | aymar.garcia@saberestech
